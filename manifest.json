@@ -1,0 +1,10 @@
+{
+  "id": "lair",
+  "name": "Lair",
+  "version": "0.0.1",
+  "minAppVersion": "1.13.0",
+  "description": "Insert bases.",
+  "author": "Ben Martinez-Bateman",
+  "authorUrl": "https://www.alwaysblank.dev",
+  "isDesktopOnly": false
+}
